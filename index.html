@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Create, customize and publish a professional website with SiteForge.">
+<meta name="theme-color" content="#0b1020"><title>SiteForge — Build your website your way</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#0b1020;--panel:#111a2d;--panel2:#151f34;--line:rgba(188,202,230,.13);--text:#f4f6fb;--muted:#9aa8bf;--purple:#9b8cff;--cyan:#73d9d2;--accent:#a493ff;--radius:20px;--font:'DM Sans',sans-serif;--display:'Manrope',sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.6}a{color:inherit;text-decoration:none}button,input{font:inherit}.section-wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}.site-header{height:82px;padding:0 max(24px,calc((100vw - 1160px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(11,16,32,.82);backdrop-filter:blur(18px);position:sticky;top:0;z-index:20}.brand{display:inline-flex;align-items:center;gap:10px;font:800 20px var(--display);letter-spacing:-.8px}.brand-mark{width:32px;height:32px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#a493ff,#64d5cb);color:#10172a;font:800 18px var(--display);box-shadow:0 5px 24px #8f80ff45}.desktop-nav{display:flex;gap:30px;color:#b1bdd0;font-size:13px}.desktop-nav a:hover,.text-link:hover{color:white}.header-actions{display:flex;gap:10px}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:1px solid transparent;border-radius:12px;padding:12px 18px;font-weight:700;font-size:13px;cursor:pointer;transition:.2s ease}.button:hover{transform:translateY(-2px)}.button-primary{background:linear-gradient(110deg,#a795ff,#70d9d0);color:#11172a;box-shadow:0 9px 28px #897cff26}.button-outline{border-color:#65718b66;background:#ffffff05;color:#f4f6fb}.button-ghost{color:#c1cce0}.button-small{padding:9px 14px;font-size:12px}.button-large{padding:15px 20px}.button-full{width:100%}.hero{min-height:650px;display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:50px;padding-block:86px 80px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:1.8px;color:#a99cff}.status-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#71d9cc;margin-right:8px;box-shadow:0 0 12px #71d9cc}.hero h1,.section-heading h2,.pricing-inner h2{font:800 clamp(42px,5.3vw,68px)/1.08 var(--display);letter-spacing:-3.2px;margin:22px 0}.gradient-text{background:linear-gradient(100deg,#b5a9ff 5%,#72ddd0 90%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-lede{max-width:490px;color:#a9b5c9;font-size:16px;line-height:1.8}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-proof{display:flex;align-items:center;gap:12px;color:#8291aa;font-size:12px;margin-top:34px}.avatar-stack{display:flex}.avatar-stack span{width:27px;height:27px;margin-right:-7px;border:2px solid var(--bg);border-radius:50%;display:grid;place-items:center;background:#293551;color:#c4bcff;font-size:12px}.hero-visual{position:relative;min-width:0;padding:30px 0}.glow-orb{position:absolute;width:350px;height:350px;right:5%;top:10%;background:#7c6dff24;filter:blur(80px);border-radius:50%}.editor-window{position:relative;border:1px solid #9baad52c;background:#111b30;border-radius:18px;overflow:hidden;box-shadow:0 35px 90px #0007;transform:perspective(1200px) rotateY(-7deg) rotateX(2deg)}.editor-top,.editor-bottom{height:43px;display:flex;align-items:center;justify-content:space-between;padding:0 15px;background:#151f34;color:#91a0b9;font-size:10px}.window-dots{display:flex;gap:5px}.window-dots i{width:7px;height:7px;border-radius:50%;background:#65718a}.window-dots i:first-child{background:#f28c91}.window-dots i:nth-child(2){background:#e9c46a}.window-dots i:nth-child(3){background:#6bd4ba}.editor-live{color:#78d9c8}.editor-body{display:flex;min-height:340px}.editor-tools{width:42px;display:flex;flex-direction:column;align-items:center;gap:20px;padding-top:20px;color:#8d9bb3;background:#18243a}.tool-active{color:#b6aaff}.mini-site{flex:1;margin:15px;background:#eae8e1;color:#252a32;min-width:0;position:relative;overflow:hidden}.mini-nav{height:42px;padding:0 15px;display:flex;align-items:center;justify-content:space-between;font-size:7px}.mini-nav b{font:800 12px var(--display)}.mini-nav b span{color:#8879d8}.mini-nav button,.mini-content button{border:0;background:#252a32;color:white;border-radius:3px;padding:7px 9px;font-size:7px}.mini-content{padding:25px 0 20px 24px;position:relative;z-index:2}.mini-content small{font-size:6px;letter-spacing:1.2px;color:#777}.mini-content h2{font:800 35px/.99 var(--display);letter-spacing:-2px;margin:10px 0}.mini-content h2 em{font-family:Georgia,serif;color:#8372c7;font-weight:400}.mini-content p{font-size:8px;color:#666;line-height:1.5}.mini-image{position:absolute;right:0;top:78px;width:43%;height:210px;background:#b8b5a9;overflow:hidden}.image-shape{position:absolute;border-radius:50%;background:#7d8a79}.shape-one{width:170px;height:170px;right:-35px;top:20px}.shape-two{width:100px;height:160px;left:15px;bottom:-60px;background:#d2a17b}.mini-image span{position:absolute;bottom:12px;left:12px;font-size:6px;letter-spacing:1px;color:#fff}.editor-bottom .save-state{color:#75d4c1}.floating-chip{position:absolute;padding:10px 14px;border:1px solid #a9b9d62a;border-radius:12px;background:#18243a;box-shadow:0 12px 35px #0005;color:#dce4f2;font-size:11px}.chip-ai{top:3px;right:-15px}.chip-ai span{color:#b4a4ff}.chip-responsive{bottom:2px;left:-20px}.trust-strip{display:flex;align-items:center;justify-content:center;gap:22px;border-block:1px solid var(--line);padding:23px 0;color:#77869f;font-size:10px;letter-spacing:1.2px}.trust-strip b{color:#b8c2d5;font:700 11px var(--display);letter-spacing:1.6px}.trust-strip i{color:#9b8cff;font-style:normal}.feature-section{padding-block:115px}.section-heading{max-width:650px}.section-heading h2,.pricing-inner h2{font-size:48px;letter-spacing:-2.2px}.section-heading>p,.pricing-inner>div>p{color:#9caac0;max-width:490px;font-size:14px}.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:48px}.feature-card{min-height:270px;padding:27px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#141e32,#10182a);overflow:hidden;position:relative}.feature-card-large{grid-row:span 1}.feature-icon{width:38px;height:38px;display:grid;place-items:center;border:1px solid #a99cff55;background:#9b8cff14;border-radius:12px;color:#b8adff;font-size:19px}.feature-card h3{font:700 19px var(--display);margin:18px 0 7px}.feature-card p{font-size:12px;color:#9aa8bf;max-width:390px}.prompt-art{margin-top:20px;border:1px solid #71809a38;border-radius:12px;padding:12px;background:#0c1425;display:flex;flex-direction:column;gap:12px;color:#94a2ba;font-size:10px}.prompt-art b{align-self:flex-end;background:#a99aff;color:#15182c;padding:7px 10px;border-radius:7px}.prompt-lines{height:28px;border-top:1px solid #71809a2c}.template-art{display:flex;gap:9px;margin-top:28px}.template-art div{height:105px;flex:1;border-radius:8px;background:linear-gradient(145deg,#8d82ba,#e0b9a2)}.template-art div:nth-child(2){background:linear-gradient(145deg,#728c8d,#d8d2bb)}.template-art div:nth-child(3){background:linear-gradient(145deg,#b38d75,#555a72)}.layers-art{display:grid;gap:6px;margin-top:20px}.layers-art span{background:#1c2940;border:1px solid #8998b31e;border-radius:7px;padding:8px 10px;color:#aebbd0;font-size:10px}.domain-art{margin-top:24px;padding:15px;border:1px solid #7889a02d;background:#0c1425;border-radius:10px;font-size:14px}.domain-art span{color:#9d91ff}.domain-art b{display:block;color:#70d6c5;font-size:9px;margin-top:10px}.how-section{background:#10182a;border-block:1px solid var(--line);padding-block:95px}.how-inner{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px}.how-inner .section-heading h2{font-size:43px}.steps-grid{display:grid;gap:24px}.step{border-bottom:1px solid var(--line);padding-bottom:20px}.step>span{color:#a99cff;font:700 12px var(--display)}.step h3{font:700 17px var(--display);margin:6px 0}.step p{color:#9aa8bf;font-size:12px;margin:0;max-width:390px}.templates-section{padding-block:110px}.section-heading-row{display:flex;justify-content:space-between;align-items:end;max-width:none}.section-heading-row h2{margin-bottom:0}.section-heading-row>p{max-width:280px}.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}.category-card{height:210px;border-radius:14px;padding:17px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;background:linear-gradient(145deg,#6b7591,#28364e)}.category-card:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-60px;top:35px;background:#ffffff19;border:1px solid #ffffff22}.category-card span{font-size:8px;letter-spacing:1.2px;color:#e2e7f0;z-index:1}.category-card b{font:700 17px/1.25 var(--display);z-index:1}.category-portfolio{background:linear-gradient(145deg,#947b9c,#40364f)}.category-food{background:linear-gradient(145deg,#a77e62,#51413d)}.category-store{background:linear-gradient(145deg,#638b86,#2c494b)}.pricing-section{background:#10182a;border-block:1px solid var(--line);padding-block:90px}.pricing-inner{display:grid;grid-template-columns:1fr 370px;gap:60px;align-items:center}.pricing-inner h2{margin-block:18px}.pricing-card{border:1px solid #a99cff55;background:linear-gradient(145deg,#1b2540,#131c30);padding:27px;border-radius:18px;box-shadow:0 20px 60px #0003}.pricing-label{font-size:9px;letter-spacing:1.5px;color:#b3a8ff;font-weight:800}.pricing-card h3{font:700 22px var(--display);margin:10px 0 4px}.pricing-card p,.pricing-card small{color:#9aa8bf;font-size:12px}.pricing-card small{display:block;text-align:center;margin-top:13px}.site-footer{display:flex;justify-content:space-between;align-items:center;padding-block:28px;color:#8190a8;font-size:11px}.site-footer .brand{color:#f4f6fb;font-size:17px}.auth-page{min-height:100vh;background:radial-gradient(ellipse at 20% 15%,#7464c51c,transparent 36%),var(--bg)}.auth-brand{position:absolute;top:28px;left:max(28px,calc((100vw - 1100px)/2));z-index:2}.auth-shell{width:min(1100px,calc(100% - 48px));min-height:720px;margin:0 auto;padding:100px 0 55px;display:grid;grid-template-columns:1fr .9fr;gap:75px;align-items:center}.auth-panel{max-width:410px;width:100%;margin:auto}.auth-panel h1{font:800 43px/1.12 var(--display);letter-spacing:-2px;margin:15px 0}.muted{color:#9ba9c0;font-size:13px}.auth-form{display:grid;gap:9px;margin-top:26px}.auth-form label{font-size:11px;font-weight:700;color:#cbd4e4;margin-top:8px}.auth-form input{width:100%;height:46px;border:1px solid #8493ae42;background:#111b2f;border-radius:10px;padding:0 13px;color:#fff;outline:none}.auth-form input:focus{border-color:#a493ff;box-shadow:0 0 0 3px #a493ff1c}.auth-form input::placeholder{color:#66758e}.auth-form button{margin-top:8px}.form-message{min-height:20px;font-size:12px;color:#ffaaa9}.form-message.success{color:#77dac7}.auth-switch{text-align:center;color:#98a6bc;font-size:12px;margin-top:22px}.auth-switch a,.fine-print a{color:#b5a9ff;font-weight:700}.fine-print{font-size:10px;color:#72819a;text-align:center}.auth-aside{height:530px;position:relative;overflow:hidden;border:1px solid #a99cff2d;border-radius:24px;background:radial-gradient(circle at 70% 25%,#8e7cf03d,transparent 38%),linear-gradient(145deg,#1b2742,#111a2e);display:flex;align-items:center;padding:42px}.aside-orbit{position:absolute;width:360px;height:360px;border:1px solid #a99cff28;border-radius:50%;right:-90px;top:50px;box-shadow:0 0 0 35px #a99cff08,0 0 0 70px #a99cff05}.aside-content{position:relative;z-index:1}.aside-symbol{font-size:35px;color:#b3a8ff}.aside-content h2{font:800 34px/1.15 var(--display);letter-spacing:-1.5px}.aside-content p{font-size:13px;color:#a0aec4;max-width:280px}.aside-caption{position:absolute;bottom:24px;left:42px;font-size:9px;letter-spacing:1.5px;color:#72819a}.dashboard-page{min-height:100vh;background:#0d1424}.dashboard-sidebar{position:fixed;inset:0 auto 0 0;width:235px;background:#101a2c;border-right:1px solid var(--line);padding:27px 17px;display:flex;flex-direction:column}.workspace-label{font-size:9px;letter-spacing:1.5px;color:#65748d;margin:48px 10px 12px}.dashboard-nav{display:grid;gap:5px}.dashboard-nav a,.sidebar-bottom a,.sidebar-logout{padding:11px 12px;border-radius:9px;color:#91a0b8;font-size:12px}.dashboard-nav a:hover,.sidebar-bottom a:hover,.sidebar-logout:hover,.nav-current{background:#a493ff16!important;color:#c3baff!important}.sidebar-bottom{margin-top:auto;display:grid;gap:5px}.sidebar-logout{border:0;background:transparent;text-align:left;cursor:pointer}.dashboard-main{margin-left:235px;padding:35px clamp(24px,5vw,65px);max-width:1450px}.dashboard-topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:35px}.breadcrumb{font-size:10px;color:#71819b}.dashboard-topbar h1{font:700 25px var(--display);margin:4px 0}.user-chip{display:flex;align-items:center;gap:10px;color:#bdc8da;font-size:11px}.user-avatar{width:33px;height:33px;border-radius:50%;background:#a493ff;color:#11172a;display:grid;place-items:center;font-weight:800}.welcome-banner{min-height:285px;padding:36px 42px;border-radius:19px;background:radial-gradient(circle at 80% 40%,#8879df36,transparent 30%),linear-gradient(110deg,#1d2945,#17233a);border:1px solid #a493ff2a;display:flex;align-items:center;justify-content:space-between;overflow:hidden}.welcome-banner h2{font:800 36px/1.12 var(--display);letter-spacing:-1.5px;margin:12px 0}.welcome-banner p{color:#9eacc2;font-size:12px;max-width:400px;margin-bottom:20px}.welcome-graphic{width:230px;height:200px;display:grid;place-items:center}.graphic-window{width:180px;height:145px;border:1px solid #b9b0ff77;border-radius:13px;background:#111b30;box-shadow:0 20px 60px #0005;padding:18px;transform:rotate(7deg)}.graphic-window>span{color:#b7aaff;font-size:23px}.graphic-window div{height:7px;border-radius:5px;background:#38445e;margin:9px 0;width:85%}.graphic-window div:nth-of-type(2){width:65%}.graphic-window div:nth-of-type(3){height:35px;width:100%;background:linear-gradient(90deg,#9b8cff,#70d8cc)}.graphic-window b{font-size:8px;letter-spacing:1px}.dashboard-section{margin-top:42px}.section-title-row{display:flex;justify-content:space-between;align-items:end}.section-title-row h2{font:700 22px var(--display);margin:5px 0}.soft-pill{font-size:9px;color:#a99eff;background:#a493ff14;padding:7px 10px;border-radius:30px}.empty-state{margin-top:18px;min-height:230px;border:1px dashed #8594ae42;border-radius:16px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:25px}.empty-icon{width:44px;height:44px;border-radius:13px;background:#a493ff17;color:#b8adff;display:grid;place-items:center;font-size:22px}.empty-state h3{font:700 16px var(--display);margin:13px 0 2px}.empty-state p{font-size:11px;color:#8e9db4;max-width:370px}.text-link{font-size:11px;color:#b8adff;font-weight:700}.dashboard-notice{color:#ffb9a9;font-size:11px;margin-top:12px}
+@media(max-width:900px){.desktop-nav{gap:15px}.hero{grid-template-columns:1fr;gap:25px;padding-top:65px}.hero-copy{max-width:650px}.hero-visual{max-width:650px;width:100%;margin:auto}.how-inner{grid-template-columns:1fr;gap:35px}.category-grid{grid-template-columns:repeat(2,1fr)}.auth-shell{gap:30px}.auth-aside{padding:28px}.pricing-inner{grid-template-columns:1fr 330px;gap:25px}}
+@media(max-width:650px){.section-wrap{width:calc(100% - 36px)}.site-header{height:68px;padding:0 18px}.desktop-nav{display:none}.header-actions{gap:4px}.header-actions .button{padding:8px 10px;font-size:10px}.brand{font-size:17px}.brand-mark{width:29px;height:29px}.hero{padding-block:62px 55px;min-height:auto}.hero h1{font-size:44px;letter-spacing:-2.4px}.hero-lede{font-size:14px}.hero-actions .button{flex:1}.hero-visual{padding:24px 0}.editor-window{transform:none}.editor-body{min-height:270px}.mini-content{padding:22px 0 15px 15px}.mini-content h2{font-size:27px}.mini-image{height:165px;top:74px}.mini-nav{padding:0 8px}.mini-nav div{display:none}.floating-chip{font-size:9px;padding:8px 10px}.chip-ai{right:-4px}.chip-responsive{left:-4px}.trust-strip{gap:10px;flex-wrap:wrap;font-size:8px}.trust-strip b{font-size:9px}.feature-section,.templates-section{padding-block:75px}.section-heading h2,.pricing-inner h2{font-size:38px}.feature-grid{grid-template-columns:1fr;margin-top:30px}.feature-card{min-height:240px;padding:22px}.how-section{padding-block:70px}.how-inner .section-heading h2{font-size:37px}.section-heading-row{display:block}.section-heading-row>p{margin-top:12px}.category-grid{gap:9px}.category-card{height:170px;padding:12px}.category-card b{font-size:14px}.pricing-inner{grid-template-columns:1fr}.pricing-card{max-width:420px}.site-footer{flex-wrap:wrap;gap:15px}.auth-brand{top:20px;left:20px}.auth-shell{width:calc(100% - 36px);padding:95px 0 35px;display:block;min-height:auto}.auth-panel{max-width:440px}.auth-panel h1{font-size:38px}.auth-aside{display:none}.dashboard-sidebar{width:65px;padding:22px 8px}.dashboard-sidebar .brand{font-size:0;justify-content:center}.dashboard-sidebar .brand-mark{width:34px;height:34px}.workspace-label{font-size:0;margin:35px 0 10px}.dashboard-nav a,.sidebar-bottom a,.sidebar-logout{font-size:0;text-align:center;padding:12px 4px}.dashboard-nav a:first-letter,.sidebar-logout:first-letter{font-size:17px}.dashboard-main{margin-left:65px;padding:24px 15px}.dashboard-topbar h1{font-size:21px}.user-chip{font-size:0}.welcome-banner{padding:25px 20px;min-height:250px}.welcome-banner h2{font-size:29px}.welcome-graphic{display:none}.section-title-row{display:block}.soft-pill{display:inline-block;margin-top:8px}.empty-state{padding:20px 12px}}
+
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<section data-view="home">
+<header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">S</span><span>siteforge</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a><a href="#features">Features</a><a href="#templates">Templates</a><a href="#pricing">Pricing</a>
+    </nav>
+    <div class="header-actions">
+      <a class="button button-ghost button-small" href="#login">Log in</a>
+      <a class="button button-primary button-small" href="#register">Start building <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> YOUR IDEAS. YOUR WEBSITE. YOUR WAY.</div>
+        <h1>A website that starts with <span class="gradient-text">your vision.</span></h1>
+        <p class="hero-lede">Choose a beautiful template, build with simple guided steps, or let AI shape your first draft. Then make it yours with an intuitive visual editor.</p>
+        <div class="hero-actions">
+          <a class="button button-primary button-large" href="#register">Create your website <span aria-hidden="true">→</span></a>
+          <a class="button button-outline button-large" href="#how-it-works">See how it works</a>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><span>✦</span><span>◎</span><span>◈</span></div><span>From first idea to published website</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of the SiteForge website editor">
+        <div class="glow-orb"></div>
+        <div class="editor-window">
+          <div class="editor-top"><div class="window-dots"><i></i><i></i><i></i></div><span>My new website</span><span class="editor-live">● Draft</span></div>
+          <div class="editor-body">
+            <aside class="editor-tools"><span class="tool-active">▦</span><span>＋</span><span>▤</span><span>◉</span><span>⚙</span></aside>
+            <div class="mini-site">
+              <div class="mini-nav"><b>northstar<span>.</span></b><div>Work&nbsp;&nbsp; About&nbsp;&nbsp; Contact</div><button>Let's talk ↗</button></div>
+              <div class="mini-content"><small>INDEPENDENT CREATIVE STUDIO</small><h2>Make your<br><em>next move</em><br>matter.</h2><p>Thoughtful digital experiences<br>for ambitious ideas.</p><button>Explore our work ↗</button></div>
+              <div class="mini-image"><div class="image-shape shape-one"></div><div class="image-shape shape-two"></div><span>01 / SELECTED WORK</span></div>
+            </div>
+          </div>
+          <div class="editor-bottom"><span>◉ Desktop</span><span>↶ &nbsp;↷</span><span class="save-state">All changes saved</span></div>
+        </div>
+        <div class="floating-chip chip-ai"><span>✧</span> AI-assisted creation</div>
+        <div class="floating-chip chip-responsive">▣ &nbsp; Responsive by design</div>
+      </div>
+    </section>
+
+    <section class="trust-strip section-wrap"><span>ONE WORKSPACE TO</span><b>DESIGN</b><i>✦</i><b>BUILD</b><i>✦</i><b>PUBLISH</b><i>✦</i><b>GROW</b></section>
+
+    <section class="section-wrap feature-section" id="features">
+      <div class="section-heading"><div class="eyebrow">THE CREATION STUDIO</div><h2>Everything you need to<br><span class="gradient-text">bring a website to life.</span></h2><p>Start simple. Take control when you're ready. SiteForge brings the whole journey into one place.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-card-large"><div class="feature-icon">✧</div><h3>Start with a spark</h3><p>Describe your idea and use AI-assisted tools to shape pages, structure and starter content. Your result stays editable.</p><div class="feature-art prompt-art"><span>Build a modern café website…</span><b>✦ Generate draft</b><div class="prompt-lines"></div></div></article>
+        <article class="feature-card"><div class="feature-icon">▦</div><h3>Beautiful starting points</h3><p>Explore curated designs for businesses, portfolios, stores and more.</p><div class="template-art"><div></div><div></div><div></div></div></article>
+        <article class="feature-card"><div class="feature-icon">⌘</div><h3>Make it yours</h3><p>Arrange sections, edit content and adjust styles in a visual editor.</p><div class="layers-art"><span>▤ &nbsp; Hero section</span><span>▤ &nbsp; About section</span><span>▤ &nbsp; Contact section</span></div></article>
+        <article class="feature-card"><div class="feature-icon">↗</div><h3>Publish with confidence</h3><p>Launch on a SiteForge subdomain and connect a custom domain when you're ready.</p><div class="domain-art">yourbrand<span>.siteforge.com</span><b>● Ready to publish</b></div></article>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works"><div class="section-wrap how-inner">
+      <div class="section-heading"><div class="eyebrow">A CLEARER WAY TO CREATE</div><h2>From blank page to<br><span class="gradient-text">live website.</span></h2></div>
+      <div class="steps-grid"><div class="step"><span>01</span><h3>Choose your path</h3><p>Pick a template, follow a guided setup or start with an AI-assisted draft.</p></div><div class="step"><span>02</span><h3>Shape the details</h3><p>Add your content, choose your style and refine the layout in the editor.</p></div><div class="step"><span>03</span><h3>Preview and publish</h3><p>Check every screen size, choose a plan and publish when you're ready.</p></div></div>
+    </div></section>
+
+    <section class="section-wrap templates-section" id="templates"><div class="section-heading section-heading-row"><div><div class="eyebrow">A STARTING POINT FOR EVERY IDEA</div><h2>Made for what<br>you're building.</h2></div><p>Our template library will grow across industries and creative needs.</p></div>
+      <div class="category-grid"><div class="category-card category-business"><span>01 / BUSINESS</span><b>Build trust<br>from the first click.</b></div><div class="category-card category-portfolio"><span>02 / PORTFOLIO</span><b>Put your best work<br>in the spotlight.</b></div><div class="category-card category-food"><span>03 / FOOD & HOSPITALITY</span><b>Make them<br>hungry to visit.</b></div><div class="category-card category-store"><span>04 / ONLINE STORE</span><b>Turn great products<br>into great stories.</b></div></div>
+    </section>
+
+    <section class="pricing-section" id="pricing"><div class="section-wrap pricing-inner"><div><div class="eyebrow">START AT YOUR OWN PACE</div><h2>Build first.<br><span class="gradient-text">Publish when ready.</span></h2><p>Explore your creation workflow before choosing a publishing plan. Final plan limits and prices will be announced at launch.</p></div><div class="pricing-card"><span class="pricing-label">YOUR FIRST STEP</span><h3>Start creating</h3><p>Set up an account and begin shaping your website.</p><a class="button button-primary button-large button-full" href="#register">Create a free account →</a><small>No payment is collected by this starter release.</small></div></div></section>
+  </main>
+  <footer class="site-footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">S</span><span>siteforge</span></a><span>Build something worth visiting.</span><span>© <span id="year"></span> SiteForge</span></footer>
+</section>
+<section data-view="login" hidden>
+<a class="auth-brand brand" href="#home"><span class="brand-mark">S</span><span>siteforge</span></a><main class="auth-shell"><section class="auth-panel"><div class="eyebrow">WELCOME BACK</div><h1>Your next great<br><span class="gradient-text">website awaits.</span></h1><p class="muted">Log in to continue building and managing your websites.</p><form id="login-form" class="auth-form"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required minlength="6"><button class="button button-primary button-large button-full" type="submit">Log in <span>→</span></button><button class="button button-outline button-large button-full" id="google-login" type="button">Continue with Google</button><p class="form-message" id="login-message" role="status"></p></form><p class="auth-switch">New to SiteForge? <a href="#register">Create an account</a></p></section><aside class="auth-aside"><div class="aside-orbit"></div><div class="aside-content"><span class="aside-symbol">✳</span><h2>Good ideas deserve<br>a great place online.</h2><p>Pick up where you left off. Your creative workspace is waiting.</p></div><span class="aside-caption">SITEFORGE / YOUR CREATION STUDIO</span></aside></main>
+</section>
+<section data-view="register" hidden>
+<a class="auth-brand brand" href="#home"><span class="brand-mark">S</span><span>siteforge</span></a><main class="auth-shell"><section class="auth-panel"><div class="eyebrow">YOUR CREATION STARTS HERE</div><h1>Let's make<br><span class="gradient-text">something real.</span></h1><p class="muted">Create your account and start planning your first website.</p><form id="register-form" class="auth-form"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your full name" required maxlength="80"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required minlength="8"><label for="confirm-password">Confirm password</label><input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Enter password again" required minlength="8"><button class="button button-primary button-large button-full" type="submit">Create account <span>→</span></button><button class="button button-outline button-large button-full" id="google-register" type="button">Continue with Google</button><p class="form-message" id="register-message" role="status"></p></form><p class="auth-switch">Already have an account? <a href="#login">Log in</a></p><p class="fine-print">By creating an account, you agree to our Terms and Privacy Policy. These documents must be finalized before public launch.</p></section><aside class="auth-aside"><div class="aside-orbit"></div><div class="aside-content"><span class="aside-symbol">✳</span><h2>One idea.<br>Infinite possibilities.</h2><p>Start with a template, a guided setup or an AI-assisted idea. Make it yours as you go.</p></div><span class="aside-caption">SITEFORGE / YOUR CREATION STUDIO</span></aside></main>
+</section>
+<section data-view="dashboard" hidden>
+<aside class="dashboard-sidebar"><a class="brand" href="#home"><span class="brand-mark">S</span><span>siteforge</span></a><div class="workspace-label">WORKSPACE</div><nav class="dashboard-nav"><a class="nav-current" href="#home">▦ &nbsp; Overview</a><a href="#" data-coming-soon>▧ &nbsp; My websites</a><a href="#" data-coming-soon>✧ &nbsp; AI website builder</a><a href="#" data-coming-soon>▤ &nbsp; Templates</a><a href="#" data-coming-soon>◇ &nbsp; Domains</a></nav><div class="sidebar-bottom"><a href="#" data-coming-soon>⚙ &nbsp; Settings</a><button id="logout-button" class="sidebar-logout">↪ &nbsp; Log out</button></div></aside><main class="dashboard-main"><header class="dashboard-topbar"><div><span class="breadcrumb">Workspace / Overview</span><h1>Your workspace</h1></div><div class="user-chip"><span class="user-avatar" id="user-avatar">S</span><span id="user-display-name">Loading account…</span></div></header><section class="welcome-banner"><div><div class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</div><h2>Let's build something<br><span class="gradient-text">worth visiting.</span></h2><p>Your creation studio is ready. Start with a template or map out your website idea.</p><a href="#" class="button button-primary" data-coming-soon>＋ Create a website</a></div><div class="welcome-graphic"><div class="graphic-window"><span>✳</span><div></div><div></div><div></div><b>YOUR IDEA, ONLINE.</b></div></div></section><section class="dashboard-section"><div class="section-title-row"><div><div class="eyebrow">YOUR PROJECTS</div><h2>Websites</h2></div><span class="soft-pill">Creation tools coming in Phase 2–4</span></div><div class="empty-state"><div class="empty-icon">▧</div><h3>Your first website starts here.</h3><p>Once the template marketplace and creation engine are ready, your projects will appear here.</p><a href="#home#templates" class="text-link">Explore the platform overview →</a></div></section><div class="dashboard-notice" id="dashboard-notice" role="status"></div></main>
+</section>
+<script type="module">
+import { initializeApp, getApps } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
+import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, GoogleAuthProvider, signInWithPopup, updateProfile, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js";
+import { getFirestore, doc, getDoc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCII5gRb1rCQGZAcfzoJb6Z89hyfdkpoLo",
+  authDomain: "siteforge-68a29.firebaseapp.com",
+  projectId: "siteforge-68a29",
+  storageBucket: "siteforge-68a29.firebasestorage.app",
+  messagingSenderId: "853143475830",
+  appId: "1:853143475830:web:51ab1f5370b06ca7eb7157",
+  measurementId: "G-0WFK7LQDHJ"
+};
+
+
+const isFirebaseConfigured = Boolean(
+  firebaseConfig.apiKey &&
+  firebaseConfig.authDomain &&
+  firebaseConfig.projectId &&
+  firebaseConfig.storageBucket &&
+  firebaseConfig.messagingSenderId &&
+  firebaseConfig.appId &&
+  !firebaseConfig.apiKey.startsWith("REPLACE_WITH")
+);
+const app = getApps().length ? getApps()[0] : initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+const $ = (id) => document.getElementById(id);
+const routeNames = ['home','login','register','dashboard'];
+
+function showView(name) {
+  if (!routeNames.includes(name)) name = 'home';
+  document.querySelectorAll('[data-view]').forEach(el => el.hidden = el.dataset.view !== name);
+  document.body.className = name === 'home' ? '' : name === 'dashboard' ? 'dashboard-page' : 'auth-page';
+  if (location.hash !== `#${name}`) history.replaceState(null, '', `#${name}`);
+  window.scrollTo(0, 0);
+}
+function go(name) { showView(name); }
+window.addEventListener('hashchange', () => showView(location.hash.slice(1)));
+document.addEventListener('click', (event) => {
+  const link = event.target.closest('a[href^="#"]');
+  if (!link) return;
+  const target = link.getAttribute('href').slice(1);
+  if (routeNames.includes(target)) { event.preventDefault(); go(target); }
+});
+
+async function createUserProfile(user, suppliedName = '') {
+  const profileRef = doc(db, 'users', user.uid);
+  await setDoc(profileRef, {
+    uid: user.uid,
+    displayName: suppliedName || user.displayName || '',
+    email: user.email || '',
+    photoURL: user.photoURL || '',
+    createdAt: serverTimestamp(),
+    updatedAt: serverTimestamp(),
+    accountStatus: 'active'
+  }, { merge: true });
+}
+async function ensureUserProfile(user) {
+  const profileRef = doc(db, 'users', user.uid);
+  const snapshot = await getDoc(profileRef);
+  if (!snapshot.exists()) await createUserProfile(user);
+}
+async function registerWithEmail({name,email,password}) {
+  const credential = await createUserWithEmailAndPassword(auth,email,password);
+  await updateProfile(credential.user,{displayName:name});
+  await createUserProfile(credential.user,name);
+  return credential.user;
+}
+async function loginWithEmail(email,password) {
+  const credential = await signInWithEmailAndPassword(auth,email,password);
+  await ensureUserProfile(credential.user);
+  return credential.user;
+}
+async function loginWithGoogle() {
+  const credential = await signInWithPopup(auth,new GoogleAuthProvider());
+  await ensureUserProfile(credential.user);
+  return credential.user;
+}
+function friendlyError(error, mode) {
+  const common = {
+    'auth/invalid-credential':'The email or password is incorrect.',
+    'auth/user-disabled':'This account has been disabled.',
+    'auth/too-many-requests':'Too many attempts. Please try again later.',
+    'auth/popup-closed-by-user':'The Google sign-in window was closed.',
+    'auth/invalid-email':'Enter a valid email address.'
+  };
+  const registration = {
+    'auth/email-already-in-use':'An account already exists with this email. Try logging in.',
+    'auth/weak-password':'Choose a stronger password.'
+  };
+  return (mode === 'register' ? registration[error.code] : null) || common[error.code] || error.message || 'Something went wrong. Please try again.';
+}
+function setMessage(id, message, success=false) {
+  const node=$(id); node.textContent=message; node.className='form-message'+(success?' success':'');
+}
+$('login-form').addEventListener('submit', async (event) => {
+  event.preventDefault(); const form=event.currentTarget; const button=form.querySelector('[type="submit"]');
+  button.disabled=true; setMessage('login-message','Signing you in…');
+  try { await loginWithEmail(form.email.value.trim(),form.password.value); setMessage('login-message','Login successful. Opening your workspace…',true); go('dashboard'); }
+  catch(error) { setMessage('login-message',friendlyError(error,'login')); button.disabled=false; }
+});
+$('google-login').addEventListener('click', async (event) => {
+  const button=event.currentTarget; button.disabled=true; setMessage('login-message','Opening Google sign-in…');
+  try { await loginWithGoogle(); go('dashboard'); }
+  catch(error) { setMessage('login-message',friendlyError(error,'login')); button.disabled=false; }
+});
+$('register-form').addEventListener('submit', async (event) => {
+  event.preventDefault(); const form=event.currentTarget; const button=form.querySelector('[type="submit"]');
+  if(form.password.value !== form.confirmPassword.value) { setMessage('register-message','Your passwords do not match.'); return; }
+  if(form.password.value.length < 8) { setMessage('register-message','Your password must contain at least 8 characters.'); return; }
+  button.disabled=true; setMessage('register-message','Creating your account…');
+  try { await registerWithEmail({name:form.name.value.trim(),email:form.email.value.trim(),password:form.password.value}); setMessage('register-message','Account created. Opening your workspace…',true); go('dashboard'); }
+  catch(error) { setMessage('register-message',friendlyError(error,'register')); button.disabled=false; }
+});
+$('google-register').addEventListener('click', async (event) => {
+  const button=event.currentTarget; button.disabled=true; setMessage('register-message','Opening Google sign-in…');
+  try { await loginWithGoogle(); go('dashboard'); }
+  catch(error) { setMessage('register-message',friendlyError(error,'register')); button.disabled=false; }
+});
+$('logout-button').addEventListener('click', async () => {
+  try { await signOut(auth); go('home'); }
+  catch(error) { $('dashboard-notice').textContent=error.message || 'Unable to log out. Please try again.'; }
+});
+document.querySelectorAll('[data-coming-soon]').forEach(link => link.addEventListener('click', event => {
+  event.preventDefault(); $('dashboard-notice').textContent='This feature is scheduled for a later SiteForge development phase.';
+}));
+onAuthStateChanged(auth, user => {
+  if(user) {
+    const name=user.displayName || user.email || 'SiteForge member';
+    $('user-display-name').textContent=name;
+    $('user-avatar').textContent=(user.displayName || user.email || 'S').charAt(0).toUpperCase();
+    if(location.hash === '#login' || location.hash === '#register' || location.hash === '#dashboard') showView('dashboard');
+  } else if(location.hash === '#dashboard') showView('login');
+});
+$('year').textContent = new Date().getFullYear();
+showView(location.hash.slice(1) || 'home');
+
+</script>
+</body></html>
